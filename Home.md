@@ -18,3 +18,4 @@ It is `1` if upper element is greater than pre upper, `2` vice versa, and `3` if
 * `gotoL [int]` - perform `goto` operation if `cmp` equals to 2
 * `gotoE [int]` - perform `goto` operation if `cmp` equals to 3
 * `gotoNE [int]` - perform `goto` operation if `cmp` does not equal to 3
+* `end` - finish the programm (not necessary)
